@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prodlaser.github.io/club-hits/sitemap.xml
